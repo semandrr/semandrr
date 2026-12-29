@@ -1,6 +1,4 @@
-Just an 18 y.o IT geek and college student (Information systems specialist). My hobbies include coding, tinkering with technology and reading.
-
-Currently there is (almost) nothing interesting to see in my profile, most of my own repositories/repositories where I am assigned as collaborator are private due to them being personal projects.
+Just a 19 y.o IT geek and college student (Information systems specialist) who creates things in his free time.
 
 ## What I use
 
@@ -15,7 +13,6 @@ Currently there is (almost) nothing interesting to see in my profile, most of my
 
 ![](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
 
 ### IDE/Editors
 
@@ -29,3 +26,7 @@ Currently there is (almost) nothing interesting to see in my profile, most of my
 ![](https://img.shields.io/badge/gimp-5C5543?style=for-the-badge&logo=gimp&logoColor=white)
 ![](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B)
 ![](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
+![](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![](https://img.shields.io/badge/Sqlite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
